@@ -10,3 +10,39 @@ console.menucontroller.oncommand = function() {
    console.log(commandsSent);
 }
 ```
+**onmistake**
+```js
+console.menucontroller.onmistake = function() {
+   console.log("There's an error!");
+}
+```
+**color**
+```js
+console.log(console.menucontroller.color('Hello!', 'red'));
+``
+**bold**
+```js
+console.log(console.menucontroller.bold("Hello!"));
+``
+**onkeydown**
+```js
+console.menucontroller.onkeydown();
+```
+**addCommand**
+```js
+console.menucontroller.addCommand("command", function() {
+   console.log("Hello World!");
+});
+```
+**backHome**
+```js
+console.menucontroller.backHome();
+```
+**createSection**
+```js
+console.menucontroller.createSection("Section_Name");
+```
+**getFileData**
+```js
+console.log(console.menucontroller.getFileData('text.txt');
+```
