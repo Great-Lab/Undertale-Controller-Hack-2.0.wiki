@@ -19,14 +19,16 @@ console.menucontroller.onmistake = function() {
 **color**
 ```js
 console.log(console.menucontroller.color('Hello!', 'red'));
-``
+```
 **bold**
 ```js
 console.log(console.menucontroller.bold("Hello!"));
-``
+```
 **onkeydown**
 ```js
-console.menucontroller.onkeydown();
+console.menucontroller.onkeydown(function() {
+console.log("Hello!");
+});
 ```
 **addCommand**
 ```js
